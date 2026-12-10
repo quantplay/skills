@@ -18,15 +18,9 @@ Every tool is read-only and annotated (`readOnlyHint`, `destructiveHint`, `openW
 cannot place, modify or cancel orders, square off positions or change risk limits. You can
 disconnect any agent in Quantplay → Settings → AI Integration.
 
-**Not financial advice.** Quantplay shows your own account data and market information. It is not professional financial or investment advice, and it does not tell you what to buy, sell or hold.
+**Not financial advice.** Quantplay shows your own account data and market information. It is not professional financial or investment advice, and it does not tell you what to buy, sell or hold. Answers are written by AI from your account data. Check figures in your broker's app before you act on them.
 
 ## Install
-
-Paste this into any agent:
-
-```
-Set up Quantplay by following https://raw.githubusercontent.com/quantplay/skills/main/setup.md
-```
 
 **Claude Code**
 
