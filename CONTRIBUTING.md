@@ -8,4 +8,4 @@ Public repo: never commit keys, tokens, account IDs or internal hostnames.
 - The repo root is the plugin for Claude, Codex, Cursor, Grok Build and Muse Code. Keep `skills/<name>/` to the skill alone: a plugin manifest inside it makes ClawHub refuse it as a skill.
 - Claims must match what the server enforces: "10+ brokers", risk limits "auto-exit" (never "block"), and this listing is read-only.
 - PRs go to `dev`.
-- Never add a CLAUDE.md, AGENTS.md, `.claude/` folder, script or extensionless file at any level: the Claude directory submission reads the repo root and refuses them. `claude-directory/quantplay/` is a markdown-only copy kept as a fallback submission path. It ships only Markdown, JSON and the icon, has its own version, and its SKILL.md must match `skills/quantplay/SKILL.md` apart from the version line.
+- Never add a CLAUDE.md, AGENTS.md, `.claude/` folder, script, extensionless file (including `.gitignore`) or second `.claude-plugin` folder anywhere: the Claude directory submission reads the repo root and refuses them.
