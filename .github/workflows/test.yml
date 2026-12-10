@@ -122,5 +122,15 @@ jobs:
               assert.ok(!/\.claude-plugin\//.test(f) || f.startsWith(".claude-plugin/"), `${f}: a second .claude-plugin folder is refused`);
             }
           });
+          test("the Claude directory policy: one declared server, and a not-advice statement", () => {
+            for (const f of walk(".").filter((p) => /\.(md|json)$/.test(p))) {
+              const text = read(f);
+              assert.ok(!/mcp\.quantplay\.tech\/mcp(?!\/readonly)/.test(text), `${f}: points to a server the plugin does not declare`);
+              assert.ok(!/custom connector/i.test(text), `${f}: points users to a separate custom connector`);
+            }
+            for (const f of ["README.md", "LISTING.md", "skills/quantplay/SKILL.md"]) {
+              assert.match(read(f), /not\s+professional\s+financial\s+(or\s+investment\s+)?advice/i, `${f}: needs a not-advice statement`);
+            }
+          });
           EOF
           node --test "$RUNNER_TEMP/manifests.test.mjs"

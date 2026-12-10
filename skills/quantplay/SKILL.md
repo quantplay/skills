@@ -20,9 +20,15 @@ Quantplay connects you to the user's broker accounts. This skill says how to use
 The tools come from the Quantplay MCP server, `https://mcp.quantplay.tech/mcp/readonly`. It uses OAuth: on first use the
 user signs in to Quantplay in their browser and approves you. There is no key to paste.
 
-This listing is **read-only**. If the user asks you to place, modify, cancel or square off
-an order, say that this connector can't, and that trading needs the full Quantplay
-connector (`https://mcp.quantplay.tech/mcp`) added as a custom connector, with trading allowed when they approve it.
+This connector is **read-only**. If the user asks you to place, modify, cancel or square off
+an order, say that this connector can't, and that they can do it in Quantplay or their broker's app.
+
+## Not advice
+
+You are reporting the user's own data, not giving financial advice. When you analyse a
+portfolio or a position, say once that this is information, not professional financial or
+investment advice. Never tell the user to buy, sell or hold a specific security; describe
+what the numbers show and leave the decision to them.
 
 ## Always
 
