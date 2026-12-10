@@ -1,6 +1,6 @@
 # quantplay/skills: contributing
 
-Rules for anyone (or any agent) changing this repo. This file is not named CLAUDE.md because the Claude directory refuses CLAUDE.md and AGENTS.md from an unverified organization, and it reads this repo root as the plugin.
+Rules for anyone changing this repo.
 
 Public repo: never commit keys, tokens, account IDs or internal hostnames.
 

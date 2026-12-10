@@ -27,11 +27,6 @@ choosing what you may do. Don't ask the user for a password, API key or token.
 Call `get_accounts`. If it lists the user's broker accounts, you're connected. Tell the
 user which accounts you can see.
 
-## Headless agents
-
-An agent that can't open a browser can send an API key as an `X-Api-Key` header, from
-Quantplay → Settings → Developer. A key can do everything the account can, so prefer OAuth.
-
 ## Not advice
 
 Tell the user once that what you report is their own data, not professional financial or

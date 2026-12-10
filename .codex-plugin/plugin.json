@@ -39,7 +39,7 @@
     "websiteURL": "https://quantplay.tech",
     "defaultPrompt": [
       "What's my P&L today across all my accounts?",
-      "Which of my holdings are down more than 15% and how much would averaging down cost?",
+      "Which of my holdings are down more than 15% from my average price?",
       "Show my open option positions and what strategy each one is"
     ],
     "brandColor": "#4f8bff",
@@ -68,7 +68,7 @@
             },
             {
               "description": "Holdings review",
-              "prompt": "Analyse my holdings. Anything I should worry about?",
+              "prompt": "Analyse my holdings for concentration and drawdowns.",
               "tools_triggered": "get_accounts, get_holdings",
               "expected_behavior": "Summarises holdings, flags concentration above roughly 25% and large drawdowns from average price, without recommending trades."
             },
