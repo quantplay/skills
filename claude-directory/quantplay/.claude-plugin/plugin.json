@@ -1,7 +1,7 @@
 {
   "name": "quantplay",
   "displayName": "Quantplay",
-  "description": "Read your Indian broker accounts in plain English: positions, holdings, orders, margins, P&L, option chains and market data across 10+ brokers. Read-only, and not financial advice.",
+  "description": "Trading and investing agent for Indian stock markets: read your Zerodha, Upstox, Angel One, Kotak and other accounts (10+ brokers) in plain English. P&L, positions, holdings, orders, margins and option chains. Read-only, not financial advice.",
   "version": "1.0.0",
   "author": {
     "name": "Quantplay",
@@ -10,6 +10,23 @@
   "homepage": "https://quantplay.tech/blog/quantplay-mcp-server",
   "repository": "https://github.com/quantplay/skills",
   "license": "MIT",
+  "keywords": [
+    "zerodha",
+    "upstox",
+    "angel-one",
+    "kotak",
+    "trading",
+    "investing",
+    "stocks",
+    "portfolio",
+    "pnl",
+    "option-chain",
+    "nifty",
+    "nse",
+    "bse",
+    "india",
+    "broker"
+  ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://quantplay.tech/blog/quantplay-mcp-server",
   "supportUrl": "https://quantplay.tech/support",
