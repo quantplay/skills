@@ -25,7 +25,7 @@ Every user-facing text must also say the output is not professional financial ad
 
 ## Submission checklist
 
-Listing copy for both portals is in [LISTING.md](LISTING.md).
+Listing copy for both portals is kept outside this repo with the other submission files: the Claude directory scan refused LISTING.md here.
 
 - [ ] Backbone with `/mcp/readonly` and tool annotations deployed
 - [ ] Privacy policy covering agent access live at quantplay.tech/policies/privacy

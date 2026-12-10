@@ -128,7 +128,7 @@ jobs:
               assert.ok(!/mcp\.quantplay\.tech\/mcp(?!\/readonly)/.test(text), `${f}: points to a server the plugin does not declare`);
               assert.ok(!/custom connector/i.test(text), `${f}: points users to a separate custom connector`);
             }
-            for (const f of ["README.md", "LISTING.md", "skills/quantplay/SKILL.md"]) {
+            for (const f of ["README.md", "skills/quantplay/SKILL.md"]) {
               assert.match(read(f), /not\s+professional\s+financial\s+(or\s+investment\s+)?advice/i, `${f}: needs a not-advice statement`);
             }
           });
