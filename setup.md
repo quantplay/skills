@@ -6,14 +6,11 @@ Instructions for an AI agent. Follow them in order.
 
 Quantplay is a hosted MCP server over streamable HTTP with OAuth. Nothing to install.
 
-- Read-only (portfolio, P&L, market data): `https://mcp.quantplay.tech/mcp/readonly`
-- Full, including trading, for users who choose it: `https://mcp.quantplay.tech/mcp`
-
-Use the read-only URL unless the user explicitly asks to trade through you.
+URL: `https://mcp.quantplay.tech/mcp/readonly` (read-only: portfolio, P&L, market data).
 
 | Client | How |
 |---|---|
-| Claude (web/desktop) | Settings → Connectors → Add custom connector → paste the URL |
+| Claude (web/desktop) | Settings → Connectors → Browse connectors → Quantplay → Connect |
 | ChatGPT | Settings → Apps → Advanced settings → Developer mode → Create app → paste the URL, OAuth |
 | Claude Code | `claude mcp add --transport http quantplay https://mcp.quantplay.tech/mcp/readonly` then `/mcp` → quantplay → Authenticate |
 | Codex | `codex mcp add quantplay --url https://mcp.quantplay.tech/mcp/readonly` then `codex mcp login quantplay` |
@@ -34,3 +31,8 @@ user which accounts you can see.
 
 An agent that can't open a browser can send an API key as an `X-Api-Key` header, from
 Quantplay → Settings → Developer. A key can do everything the account can, so prefer OAuth.
+
+## Not advice
+
+Tell the user once that what you report is their own data, not professional financial or
+investment advice. Don't tell them to buy, sell or hold a specific security.

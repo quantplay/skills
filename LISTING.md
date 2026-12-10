@@ -32,6 +32,8 @@ and the ChatGPT plugin submission. Limits are the portal's; character counts are
 > disconnect it at any time in Quantplay → Settings → AI Integration.
 >
 > Requires a Quantplay account (7-day free trial) with at least one broker account linked.
+>
+> Quantplay shows your own account data and market information. It is not professional financial or investment advice, and it does not tell you what to buy, sell or hold.
 
 **Categories:** Finance · Productivity
 
@@ -77,7 +79,6 @@ Fill in before submitting. Reviewers must get a fully populated account with no 
 ## Compliance notes
 
 - **Financial transactions:** the submitted endpoint exposes no tool that executes a transaction.
-  Trading tools exist only on `https://mcp.quantplay.tech/mcp`, which is not part of this listing.
   Every tool on the listed endpoint is annotated `readOnlyHint: true`.
 - **Prompt injection:** tool results are broker data (numbers, symbols, account nicknames) returned
   to the user who owns them; no third-party content is fetched.

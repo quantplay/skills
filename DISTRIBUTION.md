@@ -19,9 +19,9 @@ Where Quantplay is listed for AI agents. Update a row the day its status changes
 Anthropic's Software Directory Policy §4A bars software that "executes financial transactions on
 behalf of users" unless permitted in writing. OpenAI lists "execution of ... investment trades" as
 prohibited. Both directories sync tools from the submitted URL, so the listings use `/mcp/readonly`,
-where trading tools don't exist. Trading stays available on `/mcp` as a user-added custom connector.
-A written exception from Anthropic (mcp-review@anthropic.com) would allow the Claude listing to
-point at the full endpoint.
+where trading tools don't exist. Nothing in this repo may point users to another endpoint or a
+separately added connector: the Claude directory refuses a plugin whose text adds a server it does not declare.
+Every user-facing text must also say the output is not professional financial advice.
 
 ## Submission checklist
 
