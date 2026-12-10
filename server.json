@@ -13,10 +13,6 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.quantplay.tech/mcp/readonly"
-    },
-    {
-      "type": "streamable-http",
-      "url": "https://mcp.quantplay.tech/mcp"
     }
   ]
 }

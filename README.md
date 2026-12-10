@@ -14,14 +14,11 @@ https://mcp.quantplay.tech/mcp/readonly
 Streamable HTTP, hosted, OAuth 2.1 with PKCE and dynamic client registration. Nothing to install
 and no key to paste: the first call opens Quantplay so you can sign in and approve the agent.
 
-| Endpoint | Tools | Use |
-|---|---|---|
-| `https://mcp.quantplay.tech/mcp/readonly` | 18 read-only tools | Directory listings and this plugin |
-| `https://mcp.quantplay.tech/mcp` | All 26, including orders | Add it yourself as a custom connector if you want the agent to trade |
+Every tool is read-only and annotated (`readOnlyHint`, `destructiveHint`, `openWorldHint`). It
+cannot place, modify or cancel orders, square off positions or change risk limits. You can
+disconnect any agent in Quantplay → Settings → AI Integration.
 
-Every tool is annotated (`readOnlyHint`, `destructiveHint`, `openWorldHint`). On the full endpoint
-you choose per agent whether it may trade or change risk limits, and you can disconnect any agent
-in Quantplay → Settings → AI Integration.
+**Not financial advice.** Quantplay shows your own account data and market information. It is not professional financial or investment advice, and it does not tell you what to buy, sell or hold.
 
 ## Install
 
