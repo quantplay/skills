@@ -118,7 +118,7 @@ jobs:
             for (const f of walk(".")) {
               assert.ok(!refused.test(f), `${f}: the Claude directory refuses this file from an unverified org`);
               assert.ok(allowed.test(f), `${f}: the Claude directory accepts only Markdown, text, JSON, YAML and images`);
-              assert.ok(!/\.claude-plugin\//.test(f) || f.startsWith(".claude-plugin/"), `${f}: a second .claude-plugin folder is refused`);
+              assert.ok(!/\.claude-plugin\//.test(f) || f.startsWith(".claude-plugin/") || f.startsWith("claude-directory/quantplay/.claude-plugin/"), `${f}: a stray .claude-plugin folder`);
             }
           });
           test("the Claude directory policy: one declared server, and a not-advice statement", () => {
@@ -136,6 +136,19 @@ jobs:
           test("no images: the directory refuses images it can't check, and keeps the listing icon from the first submission", () => {
             const images = walk(".").filter((p) => /\.(png|jpe?g|gif|webp|ico|svg|ttf|otf|woff2?)$/i.test(p));
             assert.deepEqual(images, []);
+          });
+          test("the Claude directory plugin folder: markdown and JSON only, no commands or addresses in its text", () => {
+            const dir = "claude-directory/quantplay";
+            const files = walk(dir);
+            for (const f of files) assert.match(f, /\.(md|json)$/, `${f}: only Markdown and JSON`);
+            for (const f of files.filter((p) => p.endsWith(".md"))) {
+              const text = read(f);
+              assert.ok(!/https?:|www\.|@|\.mcp\.json|\bnpx?\b|\$[A-Z{]/.test(text), `${f}: the directory refuses commands, addresses and settings-file names in plugin text`);
+            }
+            assert.deepEqual(json(join(dir, ".mcp.json")).mcpServers.quantplay, { type: "http", url: READONLY });
+            const skill = read(join(dir, "skills/quantplay/SKILL.md"));
+            assert.match(skill, /not\s+professional\s+financial/);
+            assert.match(read(join(dir, "README.md")), /not professional financial/);
           });
           EOF
           node --test "$RUNNER_TEMP/manifests.test.mjs"
