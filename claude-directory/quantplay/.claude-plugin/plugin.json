@@ -10,6 +10,7 @@
   "homepage": "https://quantplay.tech/blog/quantplay-mcp-server",
   "repository": "https://github.com/quantplay/skills",
   "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://quantplay.tech/blog/quantplay-mcp-server",
   "supportUrl": "https://quantplay.tech/support",
   "privacyPolicyUrl": "https://quantplay.tech/policies/privacy",
