@@ -134,5 +134,9 @@ jobs:
               assert.match(read(f), /AI/, `${f}: must say answers are written by AI`);
             }
           });
+          test("one image only: the directory refuses images it can't check", () => {
+            const images = walk(".").filter((p) => /\.(png|jpe?g|gif|webp|ico)$/i.test(p));
+            assert.deepEqual(images, ["assets/icon.png"]);
+          });
           EOF
           node --test "$RUNNER_TEMP/manifests.test.mjs"
