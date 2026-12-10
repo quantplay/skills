@@ -127,9 +127,11 @@ jobs:
               const text = read(f);
               assert.ok(!/mcp\.quantplay\.tech\/mcp(?!\/readonly)/.test(text), `${f}: points to a server the plugin does not declare`);
               assert.ok(!/custom connector/i.test(text), `${f}: points users to a separate custom connector`);
+              assert.ok(!/raw\.githubusercontent\.com/.test(text), `${f}: tells an agent to fetch instructions from outside the plugin`);
             }
             for (const f of ["README.md", "skills/quantplay/SKILL.md"]) {
               assert.match(read(f), /not\s+professional\s+financial\s+(or\s+investment\s+)?advice/i, `${f}: needs a not-advice statement`);
+              assert.match(read(f), /AI/, `${f}: must say answers are written by AI`);
             }
           });
           EOF
