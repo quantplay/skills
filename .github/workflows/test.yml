@@ -48,7 +48,6 @@ jobs:
             const i = json(".codex-plugin/plugin.json").interface;
             assert.deepEqual(i.capabilities, ["Read"]);
             assert.ok(i.defaultPrompt.length >= 3);
-            assert.ok(statSync(i.logo.replace("./", "")).size > 0);
           });
 
           const walk = (dir) => readdirSync(dir).flatMap((f) => {
@@ -134,9 +133,9 @@ jobs:
               assert.match(read(f), /AI/, `${f}: must say answers are written by AI`);
             }
           });
-          test("one image only: the directory refuses images it can't check", () => {
-            const images = walk(".").filter((p) => /\.(png|jpe?g|gif|webp|ico)$/i.test(p));
-            assert.deepEqual(images, ["assets/icon.png"]);
+          test("no images: the directory refuses images it can't check, and keeps the listing icon from the first submission", () => {
+            const images = walk(".").filter((p) => /\.(png|jpe?g|gif|webp|ico|svg|ttf|otf|woff2?)$/i.test(p));
+            assert.deepEqual(images, []);
           });
           EOF
           node --test "$RUNNER_TEMP/manifests.test.mjs"

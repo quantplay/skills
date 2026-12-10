@@ -11,7 +11,6 @@
   "repository": "https://github.com/quantplay/skills",
   "license": "MIT",
   "skills": "./skills/",
-  "icon": "./assets/icon.png",
   "documentationUrl": "https://quantplay.tech/blog/quantplay-mcp-server",
   "supportUrl": "https://quantplay.tech/support",
   "privacyPolicyUrl": "https://quantplay.tech/policies/privacy",
