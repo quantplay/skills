@@ -135,12 +135,12 @@ jobs:
           });
           test("no images: the directory refuses images it can't check, and keeps the listing icon from the first submission", () => {
             const images = walk(".").filter((p) => /\.(png|jpe?g|gif|webp|ico|svg|ttf|otf|woff2?)$/i.test(p));
-            assert.deepEqual(images, []);
+            assert.deepEqual(images, ["claude-directory/quantplay/.claude-plugin/icon.png"]);
           });
           test("the Claude directory plugin folder: markdown and JSON only, no commands or addresses in its text", () => {
             const dir = "claude-directory/quantplay";
             const files = walk(dir);
-            for (const f of files) assert.match(f, /\.(md|json)$/, `${f}: only Markdown and JSON`);
+            for (const f of files) assert.match(f, /\.(md|json)$|\/\.claude-plugin\/icon\.png$/, `${f}: only Markdown, JSON and the icon`);
             for (const f of files.filter((p) => p.endsWith(".md"))) {
               const text = read(f);
               assert.ok(!/https?:|www\.|@|\.mcp\.json|\bnpx?\b|\$[A-Z{]/.test(text), `${f}: the directory refuses commands, addresses and settings-file names in plugin text`);
