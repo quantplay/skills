@@ -1,4 +1,6 @@
-# quantplay/skills
+# quantplay/skills: contributing
+
+Rules for anyone (or any agent) changing this repo. This file is not named CLAUDE.md because the Claude directory refuses CLAUDE.md and AGENTS.md from an unverified organization, and it reads this repo root as the plugin.
 
 Public repo: never commit keys, tokens, account IDs or internal hostnames.
 
@@ -6,4 +8,4 @@ Public repo: never commit keys, tokens, account IDs or internal hostnames.
 - The repo root is the plugin for Claude, Codex, Cursor, Grok Build and Muse Code. Keep `skills/<name>/` to the skill alone: a plugin manifest inside it makes ClawHub refuse it as a skill.
 - Claims must match what the server enforces: "10+ brokers", risk limits "auto-exit" (never "block"), and this listing is read-only.
 - PRs go to `dev`.
-- The Claude directory gets `claude-directory/quantplay/`, not the repo root: Quantplay is not a Verified organization, so the directory refuses `CLAUDE.md` and other repo files. That folder ships only Markdown, JSON and the icon, has its own version, and its SKILL.md must match `skills/quantplay/SKILL.md` apart from the version line.
+- Never add a CLAUDE.md, AGENTS.md, `.claude/` folder, script or extensionless file at any level: the Claude directory submission reads the repo root and refuses them. `claude-directory/quantplay/` is a markdown-only copy kept as a fallback submission path. It ships only Markdown, JSON and the icon, has its own version, and its SKILL.md must match `skills/quantplay/SKILL.md` apart from the version line.

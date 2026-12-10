@@ -126,5 +126,9 @@ jobs:
             const skill = read(join(dir, "skills/quantplay/SKILL.md"));
             assert.equal(skill.replace(/^version:.*$/m, ""), read("skills/quantplay/SKILL.md").replace(/^version:.*$/m, ""), "keep the directory SKILL.md in step with skills/quantplay");
           });
+          test("the repo root stays submittable to the Claude directory", () => {
+            const refused = /(^|\/)(CLAUDE\.md|CLAUDE\.local\.md|AGENTS\.md)$|(^|\/)\.claude\//;
+            for (const f of walk(".")) assert.ok(!refused.test(f), `${f}: the Claude directory refuses this file from an unverified org`);
+          });
           EOF
           node --test "$RUNNER_TEMP/manifests.test.mjs"
