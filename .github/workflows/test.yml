@@ -113,5 +113,18 @@ jobs:
             assert.deepEqual(caps.mcpServers, [{ id: "quantplay", transport: "http", url: READONLY }]);
             assert.deepEqual(caps.skills, [{ id: "quantplay", path: "skills/quantplay/SKILL.md" }]);
           });
+          test("the Claude directory folder ships only file types an unverified org may submit", () => {
+            const dir = "claude-directory/quantplay";
+            const allowed = /\.(md|txt|json|ya?ml|png|jpe?g|gif|webp|ico)$/i;
+            const refused = /(^|\/)(CLAUDE\.md|CLAUDE\.local\.md|AGENTS\.md)$|\/\.claude\//;
+            for (const f of walk(dir)) {
+              assert.ok(allowed.test(f), `${f}: the directory refuses this file type`);
+              assert.ok(!refused.test(f), `${f}: the directory refuses this file`);
+            }
+            assert.deepEqual(json(join(dir, ".mcp.json")).mcpServers.quantplay, { type: "http", url: READONLY });
+            assert.equal(json(join(dir, ".claude-plugin/plugin.json")).name, "quantplay");
+            const skill = read(join(dir, "skills/quantplay/SKILL.md"));
+            assert.equal(skill.replace(/^version:.*$/m, ""), read("skills/quantplay/SKILL.md").replace(/^version:.*$/m, ""), "keep the directory SKILL.md in step with skills/quantplay");
+          });
           EOF
           node --test "$RUNNER_TEMP/manifests.test.mjs"
