@@ -57,6 +57,17 @@ Type `/marketplace` in Grok Build, find **Quantplay** and press `i`. This instal
 as one plugin: the skill and the read-only server from [`.mcp.json`](.mcp.json). Sign in with your
 Quantplay account on first connect.
 
+**Hermes Agent**
+
+```
+hermes plugins install quantplay
+```
+
+Once the entry is in the Hermes plugin catalog, this installs the skill and the read-only server
+from [`plugin.json`](plugin.json) and [`mcp.json`](mcp.json). Hermes runs the OAuth sign-in on
+first use. Until then, install it from this repo with
+`hermes plugins install https://github.com/quantplay/skills`.
+
 ## Risk limits
 
 Stoploss, target and kill switch are set per broker account in Quantplay, and Quantplay auto-exits

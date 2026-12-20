@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "quantplay",
+  "version": "1.0.2",
+  "description": "Read your Indian broker accounts in plain English: positions, holdings, orders, margins, P&L, option chains and live prices across Zerodha, Upstox, Angel One, Kotak and 10+ other brokers. Read-only.",
+  "author": {
+    "name": "Quantplay",
+    "url": "https://quantplay.tech"
+  },
+  "homepage": "https://www.quantplay.tech/blog/quantplay-mcp-server",
+  "repository": "https://github.com/quantplay/skills",
+  "license": "MIT",
+  "keywords": ["zerodha", "upstox", "angel-one", "kotak", "trading", "portfolio", "pnl", "option-chain", "nifty", "nse", "india", "broker", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "quantplay": { "trust": "untrusted" }
+      }
+    }
+  }
+}
