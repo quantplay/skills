@@ -1,0 +1,10 @@
+{
+  "name": "quantplay",
+  "version": "1.0.2",
+  "description": "Read your Indian broker accounts from Gemini CLI in plain English: positions, holdings, orders, margins, P&L, option chains and live market data across 10+ brokers, including Zerodha, Upstox, Angel One and Kotak, from one sign-in. Sign in with your Quantplay account on first connect.",
+  "mcpServers": {
+    "quantplay": {
+      "httpUrl": "https://mcp.quantplay.tech/mcp/readonly"
+    }
+  }
+}
