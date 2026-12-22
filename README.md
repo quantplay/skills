@@ -59,6 +59,15 @@ Type `/marketplace` in Grok Build, find **Quantplay** and press `i`. This instal
 as one plugin: the skill and the read-only server from [`.mcp.json`](.mcp.json). Sign in with your
 Quantplay account on first connect.
 
+**Gemini CLI**
+
+```
+gemini extensions install https://github.com/quantplay/skills
+```
+
+This installs the skill and the read-only server from
+[`gemini-extension.json`](gemini-extension.json). Sign in with your Quantplay account on first connect.
+
 **Hermes Agent**
 
 ```
