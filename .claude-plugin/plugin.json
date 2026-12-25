@@ -2,7 +2,7 @@
   "name": "quantplay",
   "displayName": "Quantplay",
   "description": "Read your Indian broker accounts in plain English: positions, holdings, orders, margins, P&L, option chains and market data across 10+ brokers",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": {
     "name": "Quantplay",
     "url": "https://quantplay.tech"
@@ -12,7 +12,7 @@
   "license": "MIT",
   "skills": "./skills/",
   "documentationUrl": "https://quantplay.tech/blog/quantplay-mcp-server",
-  "supportUrl": "https://quantplay.tech/support",
+  "supportUrl": "https://www.quantplay.tech/policies/support",
   "privacyPolicyUrl": "https://quantplay.tech/policies/privacy",
   "termsOfServiceUrl": "https://quantplay.tech/policies/terms"
 }
