@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "quantplay",
   "version": "1.0.2",
-  "description": "Read your Indian broker accounts in plain English: positions, holdings, orders, margins, P&L, option chains and live prices across Zerodha, Upstox, Angel One, Kotak and 10+ other brokers. Read-only.",
+  "description": "Read your Indian broker accounts in plain English: positions, holdings, orders, margins, P&L, option chains and live prices across 10+ brokers, including Zerodha, Upstox, Angel One and Kotak. Read-only.",
   "author": {
     "name": "Quantplay",
     "url": "https://quantplay.tech"
