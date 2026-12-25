@@ -55,8 +55,10 @@ review until you approve it; sign in with your Quantplay account on first connec
 
 **Grok Build**
 
-Type `/marketplace` in Grok Build, find **Quantplay** and press `i`. This installs the whole repo
-as one plugin: the skill and the read-only server from [`.mcp.json`](.mcp.json). Sign in with your
+Quantplay is waiting for approval in the
+[Grok Build marketplace](https://github.com/xai-org/plugin-marketplace/pull/1892). Once it is listed,
+type `/marketplace` in Grok Build, find **Quantplay** and press `i`. This installs the whole repo as
+one plugin: the skill and the read-only server from [`.mcp.json`](.mcp.json). Sign in with your
 Quantplay account on first connect.
 
 **Gemini CLI**
@@ -74,10 +76,8 @@ This installs the skill and the read-only server from
 hermes plugins install quantplay
 ```
 
-Once the entry is in the Hermes plugin catalog, this installs the skill and the read-only server
-from [`plugin.json`](plugin.json) and [`mcp.json`](mcp.json). Hermes runs the OAuth sign-in on
-first use. Until then, install it from this repo with
-`hermes plugins install https://github.com/quantplay/skills`.
+This installs the skill and the read-only server from [`plugin.json`](plugin.json) and
+[`mcp.json`](mcp.json). Hermes runs the OAuth sign-in on first use.
 
 ## Risk limits
 
