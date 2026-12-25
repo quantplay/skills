@@ -45,7 +45,8 @@ This installs the skill only; add the MCP server above to your agent as well.
 **GitHub Copilot**
 
 ```
-copilot plugin install quantplay/skills
+copilot plugin marketplace add quantplay/skills
+copilot plugin install quantplay@quantplay-skills
 ```
 
 This installs the skill and the read-only server from [`plugin.json`](plugin.json) and
