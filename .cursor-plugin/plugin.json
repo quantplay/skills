@@ -4,12 +4,12 @@
   "description": "Read your Indian broker accounts in plain English: positions, holdings, orders, margins, P&L, option chains and market data, across 10+ brokers from one connection.",
   "author": {
     "name": "Quantplay",
-    "email": "hello@quantplay.tech",
-    "url": "https://quantplay.tech"
+    "email": "hello@quantplay.tech"
   },
   "homepage": "https://quantplay.tech/blog/quantplay-mcp-server",
   "repository": "https://github.com/quantplay/skills",
   "license": "MIT",
+  "logo": "claude-directory/quantplay/.claude-plugin/icon.png",
   "keywords": [
     "quantplay",
     "portfolio",

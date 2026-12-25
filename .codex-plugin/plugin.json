@@ -43,6 +43,8 @@
       "Show my open option positions and what strategy each one is"
     ],
     "brandColor": "#4f8bff",
+    "logo": "./claude-directory/quantplay/.claude-plugin/icon.png",
+    "composerIcon": "./claude-directory/quantplay/.claude-plugin/icon.png",
     "supportURL": "https://www.quantplay.tech/policies/support",
     "privacyPolicyURL": "https://www.quantplay.tech/policies/privacy",
     "termsOfServiceURL": "https://www.quantplay.tech/policies/terms"
