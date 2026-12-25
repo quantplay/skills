@@ -1,6 +1,6 @@
 # Quantplay Skills
 
-Official Quantplay plugin and skills for AI agents: Claude, ChatGPT, Codex, Cursor and any MCP client.
+Official Quantplay plugin and skills for AI agents: Claude, ChatGPT, Codex, Cursor, GitHub Copilot and any MCP client.
 
 Quantplay connects an agent to your broker accounts across **10+ Indian brokers** through one
 sign-in. Ask about positions, holdings, orders, margins, P&L and option chains in plain English.
@@ -41,6 +41,16 @@ npx skills add quantplay/skills
 ```
 
 This installs the skill only; add the MCP server above to your agent as well.
+
+**GitHub Copilot**
+
+```
+copilot plugin marketplace add quantplay/skills
+copilot plugin install quantplay@quantplay-skills
+```
+
+This installs the skill and the read-only server from [`plugin.json`](plugin.json) and
+[`mcp.json`](mcp.json). In a Copilot session, run `/mcp auth quantplay` to sign in to Quantplay.
 
 **Muse Code**
 
@@ -93,7 +103,7 @@ it doesn't store your conversations.
 
 ## Support
 
-hello@quantplay.tech · [quantplay.tech/support](https://quantplay.tech/support)
+hello@quantplay.tech · [quantplay.tech/policies/support](https://www.quantplay.tech/policies/support)
 
 ## License
 

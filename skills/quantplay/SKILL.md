@@ -1,6 +1,6 @@
 ---
 name: quantplay
-version: 1.0.2
+version: 1.0.3
 description: >
   Read a user's Indian broker accounts through Quantplay: positions, holdings, orders,
   margins, P&L history, option chains, expiries and live market data, across 10+ brokers
@@ -17,8 +17,10 @@ Quantplay connects you to the user's broker accounts. This skill says how to use
 
 ## Connect
 
-The tools come from the Quantplay MCP server, `https://mcp.quantplay.tech/mcp/readonly`. It uses OAuth: on first use the
-user signs in to Quantplay in their browser and approves you. There is no key to paste.
+The tools come from Quantplay's own official MCP server, `https://mcp.quantplay.tech/mcp/readonly`.
+Quantplay runs it and documents it at https://www.quantplay.tech/blog/quantplay-mcp-server. It uses
+OAuth: on first use the user signs in to Quantplay in their browser and approves you. There is no key
+to paste.
 
 This connector is **read-only**. If the user asks you to place, modify, cancel or square off
 an order, say that this connector can't, and that they can do it in Quantplay or their broker's app.
