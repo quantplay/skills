@@ -1,5 +1,7 @@
 # Quantplay Skills
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-quantplay-skills-26441948/badge.svg)](https://www.tensorblock.co/mcp/servers/github-quantplay-skills-26441948)
+
 Official Quantplay plugin and skills for AI agents: Claude, ChatGPT, Codex, Cursor, GitHub Copilot and any MCP client.
 
 Quantplay connects an agent to your broker accounts across **10+ Indian brokers** through one
